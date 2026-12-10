@@ -6,6 +6,16 @@ info:
 http:
   method: DELETE
   url: http://localhost:3000/customers/4
+  body:
+    type: json
+    data: |-
+      {
+        "message": "Customer deleted successfully",
+        "customer": {
+          "id": 4,
+          "name": "Hnin Hnin"
+        }
+      }
   auth: inherit
 
 settings:

@@ -1,11 +1,14 @@
 info:
-  name: Update Customer
+  name: Get All Customers
   type: http
-  seq: 3
+  seq: 2
 
 http:
-  method: PATCH
-  url: http://localhost:3000/customers/1
+  method: GET
+  url: http://localhost:3000/customers
+  body:
+    type: json
+    data: ""
   auth: inherit
 
 settings:
