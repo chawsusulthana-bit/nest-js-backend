@@ -1,0 +1,25 @@
+info:
+  name: Create Currency
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000/currencies
+  body:
+    type: json
+    data: |-
+      {
+        "currencyCode": "SGD",
+        "currencyName": "Singapore Dollar",
+        "currencySymbol": "S$",
+        "isBaseCurrency": false
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

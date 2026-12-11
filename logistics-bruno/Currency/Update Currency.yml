@@ -1,0 +1,23 @@
+info:
+  name: Update Currency
+  type: http
+  seq: 3
+
+http:
+  method: PATCH
+  url: http://localhost:3000/currencies/d448be1f-7fa1-4d1b-9f8c-2b890a89465f
+  body:
+    type: json
+    data: |-
+      {
+        "currencyName": "Thai Baht Updated",
+        "currencySymbol": "THB"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false

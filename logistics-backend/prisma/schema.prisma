@@ -1,0 +1,16 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Currency {
+  id             String  @id @default(cuid())
+  currencyCode   String  @unique
+  currencyName   String
+  currencySymbol String
+  isBaseCurrency Boolean @default(false)
+}

@@ -1,0 +1,16 @@
+info:
+  name: Delete Currency
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: http://localhost:3000/currencies/65997dcf-43ba-4df1-b195-6ac7d537e1c6
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
